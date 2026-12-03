@@ -1212,7 +1212,7 @@ a {
   margin-left: 0;
 }
 
-/* ---------- Événement en cours (kits à cuisiner) ---------- */
+/* ---------- Événement en cours (grand bloc de l'accueil) ---------- */
 
 .kits {
   position: relative;
@@ -1263,9 +1263,22 @@ a {
   color: var(--color-red);
 }
 
+/* Variante sans image (vente de sapins) */
+.kits-solo .kits-body {
+  padding: 1.75rem 1.5rem 2rem;
+}
+
+.kits-solo .icon-badge {
+  margin-bottom: 0.5rem;
+}
+
+.kits-solo .kits-sub {
+  font-style: italic;
+}
+
 /* Large écran : l'image à gauche, le texte à droite, sur toute la largeur des photos */
 @media (min-width: 720px) {
-  .kits {
+  .kits:not(.kits-solo) {
     display: grid;
     grid-template-columns: 1.15fr 1fr;
   }
